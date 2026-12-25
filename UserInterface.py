@@ -1412,5 +1412,4 @@ with gr.Blocks(title="Policy Intent Compliance Assistant", theme=theme, css=css)
 if __name__ == "__main__":
     RUNS_DIR.mkdir(exist_ok=True)
     demo.queue()
-    demo.launch()
-    demo.launch(inbrowser=True)
+    demo.launch(inbrowser=True, server_name="127.0.0.1", share=False)
