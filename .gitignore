@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+check_report.html
+check_results.json
+normalized_rules.json
